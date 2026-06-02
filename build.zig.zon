@@ -1,0 +1,29 @@
+.{
+    .name = .zig_imgui,
+    .version = "0.0.0",
+    .fingerprint = 0x89399d34e4532860,
+    .minimum_zig_version = "0.17.0-dev.256+04481c76c",
+    .dependencies = .{
+        .imgui = .{
+            .url = "git+https://github.com/ocornut/imgui?ref=v1.92.7-docking#b1bcb12a624af7509894c8e77dd47416997777fa",
+            .hash = "N-V-__8AAPaAgABZhe_qrsumV412WbnTGsh4IKVTRYSF_jCc",
+        },
+        .dcimgui = .{
+            .url = "https://github.com/dearimgui/dear_bindings/releases/download/DearBindings_v0.20_ImGui_v1.92.7-docking/DearBindings_v0.20_ImGui_v1.92.7-docking.zip",
+            .hash = "N-V-__8AAK1oUATGOi7GPpZqox4DOmlD3EAM6UeMw4cKZltF",
+        },
+        .glfw = .{
+            .url = "git+https://github.com/glfw/glfw?ref=3.4#7b6aead9fb88b3623e3b3725ebb42670cbe4c579",
+            .hash = "N-V-__8AAKE_TAAJO1RHyQ6MPZFPLLCAyHNu7iYXh7n1KEfH",
+        },
+        .dawn = .{
+            .url = "https://github.com/google/dawn/releases/download/v20260423.175430/dawn-headers-31e25af254ab572c77054edec4946d2244e184dd.tar.gz",
+            .hash = "N-V-__8AADSpZAOImIKqHHYUEo0QavHWXdGsLLGT6THB3dqT",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+    },
+}
